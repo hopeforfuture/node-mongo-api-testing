@@ -1,0 +1,27 @@
+{
+  "name": "mongo-api-testing",
+  "version": "1.0.0",
+  "description": "Database driven API testing in JEST.",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon index.js",
+    "test": "NODE_ENV=test jest --detectOpenHandles --forceExit --runInBand"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testTimeout": 30000,
+    "transform": {}
+  },
+  "author": "Manojit Nandi",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jest": "^30.2.0",
+    "mongodb-memory-server": "^10.2.3",
+    "mongoose": "^8.19.2",
+    "nodemon": "^3.1.10",
+    "supertest": "^7.1.4",
+    "@faker-js/faker": "^7.6.0"
+  }
+}
